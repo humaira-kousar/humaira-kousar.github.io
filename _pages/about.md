@@ -22,6 +22,7 @@ Outside the lab, you'll find me snowboarding, picking up new languages, or swapp
 * **Sep 2026** -- Our new preprint, ["Overcoming Scaling Limits in On-Policy Self-Distillation for LLM Reasoning"](https://arxiv.org/abs/2609.37915), is now available on arXiv.
 * **July 2026** -- Our paper, "Router-Guided Data Selection for Efficient Deep Learning" (ICML 2026 workshop), received the Best Student Paper Award!
 * **July 2026** -- Presented "PruneFuse: Efficient Data Selection via Weight Pruning and Network Fusion" at ICML 2026 in Seoul, South Korea.
+* **June 2026** -- Successfully passed my Ph.D. Dissertation Defense!
 * **May 2026** -- Our paper, "PruneFuse: Efficient Data Selection via Weight Pruning and Network Fusion", received a Featured Certification (Spotlight) in TMLR, accepted to be presented in ICML 2026.
 * **May 2026** -- Two papers accepted to ICML workshop 2026. 
 * **March 2026** -- Our Workshop, ["AI Modeling for Disappearing Knowledge (AIM4DK)"](https://aim4dk.vercel.app/), has been accepted in IJCAI-ECAI'26.
@@ -61,7 +62,7 @@ Outside the lab, you'll find me snowboarding, picking up new languages, or swapp
 
 - <span class="venue-tag">Under Review</span>**Overcoming Scaling Limits in On-Policy Self-Distillation for LLM Reasoning**<br>
   MI Hossain, **Humaira Kousar**, IC Tourni<br>
-  arXiv preprint, 2026 (under review)<br>
+  International Conference on Learning Representations (ICLR), 2026 (under review)<br>
   <a href="https://arxiv.org/pdf/2609.37915" class="btn btn--small btn--glass">Pdf</a> <a href="/files/bibtex/hossain2026overcoming.bib" class="btn btn--small btn--glass">Bibtex</a>
 
 - <span class="venue-tag">Under Review</span>**Consistent Low-Rank Aggregation for Federated LoRA Fine-Tuning**<br>
@@ -105,6 +106,7 @@ Center for Applied Research in Artificial Intelligence (CARAI),
 
 ## 📚 Academic Service {#academic-services}
 * **Organizer:** [AIM4DK: AI Modeling for Disappearing Knowledge](https://aim4dk.vercel.app/), workshop at IJCAI-ECAI'26
-* **Conference Reviewer:** ICLR'26–27, NeurIPS'26, AAAI'26, EACL'26
+* **Program Committee:** AAAI 2027 Demonstration Program
+* **Conference Reviewer:** ICLR'26–27, NeurIPS'26, AAAI'26, EACL'26, CVPR'27
 * **Workshop Reviewer:** NeurIPS (WiML'25–26, GlobalSouthAI'26, ATTRIB'24), ICML (AI4GOOD'26, GlobalSouthML'26, AdaptFM'26)
 * **Volunteer:** NeurIPS WiML'25–26
