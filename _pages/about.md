@@ -43,6 +43,10 @@ Outside the lab, you'll find me snowboarding, picking up new languages, or swapp
 ## 🏆 Awards & Honors {#awards}
 * **Best Student Paper Award**, ICML 2026 Workshop, for "Router-Guided Data Selection for Efficient Deep Learning" (2026)
 * **Featured Certification (Spotlight)**, Transactions on Machine Learning Research (TMLR), for "PruneFuse: Efficient Data Selection via Weight Pruning and Network Fusion" (2026)
+* **Han Chul Hee Augustino Scholarship Award** (2026)
+* **Fully Funded Ph.D. Scholarship**, Korea Advanced Institute of Science and Technology (KAIST)
+* **Best Project Award**, COMPPEC 2019
+* **High Achiever Award**, National University of Sciences and Technology (NUST)
 
 ## 📚 Publications {#publications}
 - <span class="venue-tag">NeurIPS'24 WS</span>**Pruning-based Data Selection and Network Fusion for Efficient Deep Learning**<br>
