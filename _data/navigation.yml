@@ -1,9 +1,5 @@
 # main links links
 main:
-  - title: "CV"
-    # url: /cv/
-    url: /files/Updated CV - Humaira.pdf
-
   - title: "News"
     url: /#news
 
