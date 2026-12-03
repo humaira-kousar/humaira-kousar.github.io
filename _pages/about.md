@@ -45,7 +45,7 @@ Outside the lab, you'll find me snowboarding, picking up new languages, or swapp
 * **Featured Certification (Spotlight)**, Transactions on Machine Learning Research (TMLR), for "PruneFuse: Efficient Data Selection via Weight Pruning and Network Fusion" (2026)
 * **Han Chul Hee Augustino Scholarship Award** (2026)
 * **Fully Funded Ph.D. Scholarship**, Korea Advanced Institute of Science and Technology (KAIST)
-* **Best Project Award**, COMPPEC 2019
+* **Best Project Award**, [COMPPEC](https://comppec.com/) 2019
 * **High Achiever Award**, National University of Sciences and Technology (NUST)
 
 ## 📚 Publications {#publications}
